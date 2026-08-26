@@ -2,8 +2,8 @@
 
 public class CP extends Conta {
 
-    public CP(String numero, String agencia, String titular, double saldoInicial) {
-        super(numero, agencia, titular, saldoInicial);
+    public CP(String numero, String agencia, String titular) {
+        super(numero, agencia, titular);
     }
 
     @Override

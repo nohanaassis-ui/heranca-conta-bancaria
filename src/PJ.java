@@ -1,8 +1,8 @@
 
 public class PJ extends Conta {
 
-    public PJ (String numero, String agencia, String titular, double saldoInicial) {
-        super(numero, agencia, titular, saldoInicial);
+    public PJ (String numero, String agencia, String titular) {
+        super(numero, agencia, titular);
     }
 
     @Override

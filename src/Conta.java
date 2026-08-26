@@ -5,11 +5,11 @@ public abstract class Conta {
     private String titular;
     protected double saldo;
 
-    public Conta(String numero, String agencia, String titular, double saldoInicial) {
+    public Conta(String numero, String agencia, String titular) {
         this.numero = numero;
         this.agencia = agencia;
         this.titular = titular;
-        this.saldo = saldoInicial;
+        this.saldo = 0;
     }
 
     public void depositar(double valor) {
